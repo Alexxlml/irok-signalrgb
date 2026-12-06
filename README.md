@@ -11,6 +11,7 @@ Unofficial [SignalRGB](https://signalrgb.com) plugin that adds per-key RGB suppo
 - Colors are streamed to RAM only: nothing is written to the keyboard's flash, and unplugging it brings back your onboard profile
 - Hardware brightness fixed at max, so SignalRGB's brightness slider controls everything
 - Steady ~30 FPS with under 1 ms frame time
+- Handles sleep/resume and hot-plugging: the keyboard goes dark on sleep and picks the effect back up after resume or reconnect
 
 ![SignalRGB Inspector](images/inspector.png)
 
@@ -32,6 +33,12 @@ Close the IROK web driver (hid.irok.cc) while SignalRGB is running: both talk to
 SignalRGB's device lookup reports VID `0x1CA5` as "Hasler Rail AG". The keyboard reuses that vendor ID; it really is an IROK device.
 
 Own another IROK keyboard that uses hid.irok.cc? Open an issue with its PID (found in SignalRGB → Settings → Device Information) and a photo of the layout.
+
+## Tested
+
+- Every SignalRGB effect tried, plus Forced color and Shutdown color
+- Sleep/resume: the keyboard turns black on sleep and resumes the effect once SignalRGB starts again after login
+- Unplug/replug with SignalRGB running: the keyboard shows its onboard profile for a few seconds, then picks the effect back up
 
 ## Options
 

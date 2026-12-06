@@ -15,7 +15,7 @@
 // Checksum: byte[3] = (0x5C + length + command + 0x35 + last payload byte) & 0xFF
 // Verified against 227 distinct packets from the official driver.
 //
-// Tested: all SignalRGB effects, Forced color, Shutdown color. Colors streamed by this
+// Tested: all SignalRGB effects, Forced color, Shutdown color, sleep/resume, hot-plug. Colors streamed by this
 // plugin live in RAM only; unplugging the keyboard restores the onboard profile.
 
 export function Name() { return "IROK MG75 Pro"; }
